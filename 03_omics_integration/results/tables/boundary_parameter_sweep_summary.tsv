@@ -1,0 +1,5 @@
+resolution_kb	window_kb	n_boundaries	frac_with_CTCF	CTCF_center_enrichment
+10	100	12512	0.441	1.35
+10	200	6733	0.488	1.42
+10	300	4893	0.501	1.47
+10	500	3501	0.518	1.44

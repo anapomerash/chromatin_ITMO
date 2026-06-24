@@ -1,0 +1,51 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# environments
+.env
+.venv/
+venv/
+conda-meta/
+
+# logs / temp
+*.log
+*.tmp
+tmp/
+temp/
+
+# large raw/intermediate bioinformatics files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.cram
+*.hic
+*.cool
+*.mcool
+*.bw
+*.bigWig
+*.bedGraph
+
+# archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+

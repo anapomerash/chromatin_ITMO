@@ -1,0 +1,14 @@
+https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/day3/macs3_FE/MoPh7_H2A119Ub_FE.bw
+  dir=data/chipseq
+https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/day3/macs3_FE/MoPh7_CTCF_FE.bw
+  dir=data/chipseq
+https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/day3/macs3_FE/MoPh7_CTCF_peaks.narrowPeak
+  dir=data/chipseq
+https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/day2/tracks/rnaseq/MoPh7.rnaseq.STAR.q30.bam
+  dir=data/bam
+https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/day2/tracks/rnaseq/MoPh7.rnaseq.STAR.q30.bam.bai
+  dir=data/bam
+https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/day2/tracks/rnaseq/MoPh7.rnaseq.STAR.bw
+  dir=data/bigwig
+https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/genome/chm13v2.0_main_protein_coding_chrNames.gtf.gz
+  dir=data/annotation

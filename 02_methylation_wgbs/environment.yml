@@ -1,0 +1,25 @@
+name: omics_chromatin
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - cooler
+  - cooltools
+  - hic2cool
+  - bioframe
+  - pybigwig
+  - pysam
+  - samtools
+  - bedtools
+  - ucsc-bedgraphtobigwig
+  - numpy
+  - pandas
+  - scipy
+  - statsmodels
+  - matplotlib
+  - seaborn
+  - requests
+  - tqdm
+  - jupyterlab
+  - ipykernel

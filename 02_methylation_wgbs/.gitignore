@@ -1,0 +1,9 @@
+data/
+*.fna
+*.fai
+*.cov.gz
+*.bw
+results/tracks/*.bw
+results/tables/*.tsv.gz
+.ipynb_checkpoints/
+__pycache__/

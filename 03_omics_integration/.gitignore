@@ -1,0 +1,8 @@
+data/
+*.mcool
+*.bam
+*.bai
+*.bw
+*.gtf.gz
+.ipynb_checkpoints/
+__pycache__/

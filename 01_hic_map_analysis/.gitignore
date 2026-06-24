@@ -1,0 +1,9 @@
+data/
+*.hic
+*.mcool
+*.fna
+*.fna.gz
+*.fai
+results/**/*.bw
+.ipynb_checkpoints/
+__pycache__/
